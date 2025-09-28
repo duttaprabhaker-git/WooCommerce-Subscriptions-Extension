@@ -1,0 +1,8 @@
+/* WooCommerce Subscriptions Extension Styles */
+.wc-subscription-badge {
+    background: #e9c46a;
+    color: #000;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+}
